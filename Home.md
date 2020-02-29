@@ -9,6 +9,7 @@ Minature version of TEC-1
 ## Literature Review
 
 ## Observe and Question 
+Members made many change requests, current status unknown
 
 ## Theory - testable
 
